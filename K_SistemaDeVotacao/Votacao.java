@@ -10,7 +10,7 @@ public class Votacao
     private int NumeroSecao; 
     private int NumeroCandidato;
     
-    Votacao()
+    public Votacao()
     {
         this(0, 0);
     }

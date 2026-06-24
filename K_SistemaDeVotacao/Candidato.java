@@ -13,12 +13,12 @@ public class Candidato {
     private int numCandidato;
     private int numVotos;
     
-    Candidato()
+    public Candidato()
     {
         this(0, 0);
     }
     
-    Candidato(int numeroCandidato, int numeroVotos)
+    public Candidato(int numeroCandidato, int numeroVotos)
     {
         this.numCandidato = numeroCandidato;
         this.numVotos = numeroVotos;

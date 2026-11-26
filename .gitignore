@@ -1,0 +1,52 @@
+# Java - arquivos compilados
+*.class
+*.jar
+*.war
+*.ear
+
+# Diretórios de compilação e build
+out/
+bin/
+build/
+dist/
+target/
+.gradle/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# NetBeans
+nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+
+# Visual Studio Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Backups
+*.bak
+*.old
+*.orig
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Configurações locais
+*.local
